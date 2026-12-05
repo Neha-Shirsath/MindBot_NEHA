@@ -1,0 +1,9 @@
+
+{
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "https://mind-bot-neha-noqq.vercel.app/api/$1"
+    }
+  ]
+}
